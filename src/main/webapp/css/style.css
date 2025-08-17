@@ -1,0 +1,87 @@
+body{
+    font-family: "roboto", sans-serif;
+    background-color: rgb(5, 2, 31);
+    color: #fff
+}
+
+a {
+    text-decoration: none;
+    color: rgb(7, 173, 224);
+}
+
+#login {
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    flex-direction: row;
+}
+
+.name input {
+    border-radius: 15px;
+    border: none;
+    width: 250px;
+    height: 40px;
+    padding-left: 15px;
+    background-color: rgb(59, 57, 57);
+    color: #fff;
+    margin-bottom: 15px;
+
+}
+
+.email input {
+    border-radius: 15px;
+    border: none;
+    width: 250px;
+    height: 40px;
+    padding-left: 15px;
+    background-color: rgb(59, 57, 57);
+    color: #fff;
+}
+
+.senha input {
+    border-radius: 15px;
+    border: none;
+    width: 250px;
+    height: 40px;
+    padding-left: 15px;
+    background-color: rgb(59, 57, 57);
+    color: #fff;
+    margin-top: 15px;
+}
+
+#telefone {
+
+margin-top: 15px;
+}
+
+.entrar input {
+    cursor: pointer;
+    width: 120px;
+    height: 40px;
+    border-radius: 20px;
+    border: none;
+    background-color: rgb(7, 132, 170);
+    color: #fff;
+}   
+    
+input::placeholder {
+    color: #ffffffd7;
+
+}
+
+.caixa img {
+    margin-top: 65px;
+    width: 160px;
+   
+}
+
+input:focus {
+    outline: none;
+}
+
+input:-webkit-autofill {
+  box-shadow: 0 0 0 1000px rgb(59, 57, 57) inset !important;
+  -webkit-text-fill-color: #ffffff !important;
+  border: none;
+}
